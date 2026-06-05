@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block page_css %}
+<link rel="stylesheet" type="text/css" href="/static/css/account_detail.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="account-detail-page">
+
+    <div class="account-header">
+
+        <div class="account-avatar">
+            {{ account['Name'][0] }}
+        </div>
+
+        <div class="account-header-info">
+            <h1>{{ account['Name'] }}</h1>
+            <p>{{ account['Type'] }}</p>
+        </div>
+
+    </div>
+
+    <div class="detail-card">
+
+        <div class="detail-card-header">
+            Account Information
+        </div>
+
+        <div class="detail-grid">
+
+            {% for key, value in account.items() %}
+
+            <div class="detail-label">
+                {{ key }}
+            </div>
+
+            <div class="detail-value">
+
+                {% if key == "Website" %}
+                    <a href="{{ value }}" target="_blank">
+                        {{ value }}
+                    </a>
+                {% else %}
+                    {{ value }}
+                {% endif %}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

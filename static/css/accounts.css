@@ -1,0 +1,130 @@
+/* *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+
+        .account-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .account-card {
+            display: block;
+            text-decoration: none;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            transition: all 0.25s ease;
+            color: inherit;
+        }
+
+        .account-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .account-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        .field {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .empty-state {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            color: #666;
+        } */
+
+.accounts-page {
+    background: #f4f6f9;
+    padding: 20px;
+}
+
+.accounts-page .container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.accounts-title {
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.account-card {
+    display: block;
+    text-decoration: none;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: all 0.25s ease;
+    color: inherit;
+}
+
+.account-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.account-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.field {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.label {
+    font-weight: 600;
+    color: #333;
+}
+
+.empty-state {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    color: #666;
+}

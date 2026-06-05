@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block page_css %}
+    <link rel="stylesheet" type="text/css" href="/static/css/accounts.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="accounts-page">
+
+    <div class="container">
+
+        <h1 class="accounts-title">Accounts</h1>
+
+        {% if accounts %}
+
+        <div class="account-grid">
+
+            {% for account in accounts %}
+
+            <a class="account-card"
+               href="/accounts/{{ account['Id'] }}">
+
+                <div class="account-name">
+                    {{ account['Name'] }}
+                </div>
+
+                <div class="field">
+                    <span class="label">Account Number:</span>
+                    {{ account['AccountNumber'] }}
+                </div>
+
+                <div class="field">
+                    <span class="label">Type:</span>
+                    {{ account['Type'] }}
+                </div>
+
+            </a>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            No Accounts Found
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endblock content %}
