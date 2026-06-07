@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block page_css %}
+    <link rel="stylesheet" type="text/css" href="/static/css/error.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="error-page">
+
+    <div class="error-code">
+        {{ status_code }}
+    </div>
+
+    <h1>OOPS...</h1>
+
+    <h2>{{ message }}</h2>
+
+    <p>
+        The page you requested could not be found or an unexpected error occurred.
+    </p>
+
+    <a href="/" class="home-button">
+        Return to Home
+    </a>
+
+</div>
+
+{% endblock content %}
